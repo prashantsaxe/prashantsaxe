@@ -32,7 +32,7 @@
   <a href="https://twitter.com/prashan96693831" target="_blank">
     <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="Twitter" height="40" width="50" />
   </a>
-  <a href="https://linkedin.com/in/prashant saxena" target="_blank">
+  <a href="https://www.linkedin.com/in/prashantsaxena04/" target="_blank">
     <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="40" width="50" />
   </a>
   <a href="https://www.leetcode.com/x_arima" target="_blank">
