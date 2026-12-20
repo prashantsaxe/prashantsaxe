@@ -18,7 +18,7 @@
 ## 🚀 About Me  
 
 - 🌱 I’m currently mastering **Django, Spring Boot and Machine Learning**  
-- 👯 I’m open to collab on **[NewzSage](https://github.com/prashantsaxe/newzSage)**  
+- 👯 I’m open to collab on **[FixPoint](https://github.com/prashantsaxe/fixPoint)**  
 - 🤝 Seeking help with **[ChatChamber](https://github.com/prashantsaxe/chatChamber)**  
 - 💬 Chat with me about **React, Node.js, PostgreSQL, Next.js, AI & ML**  
 - 📫 Reach me at: **prashantsaxena.work@gmail.com**  
